@@ -1,0 +1,7 @@
+READ ME FILE CLASS CSC256
+
+
+7/52026
+Hello, my name is Xiomara Sanchez, and this repository was created for my CSC256 class. This README will be used to document my progress throughout the course.
+
+As I complete each lesson, I will upload my code, and any important updates. This repository will serve as a record of what I have learned and the skills I develop during this class.
