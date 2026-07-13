@@ -1,0 +1,29 @@
+body{background-color:rgb(142, 247, 233)}
+/* the body is the main page and i change the background color */
+header{
+    color:rgb(0, 163, 177);
+    text-align:center;padding:10px
+
+}
+/* the h1 tag is the main heading for the page and is wanted to change the color, font, and size */
+h1{
+    font-size:50px;
+    font-family: 'times   roman', Times, serif;
+    outline: 10px solid rgb(0, 108, 110);
+}
+h2{
+    font-size:35px;
+    font-family: 'times   roman', Times, serif;
+
+}
+
+p{
+    font-size:20px;
+
+}
+ 
+img{
+    width: 200px;
+    border: 5px solid rgb(6, 73, 74);
+
+}
