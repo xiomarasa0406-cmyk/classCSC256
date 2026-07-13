@@ -5,3 +5,21 @@ READ ME FILE CLASS CSC256
 Hello, my name is Xiomara Sanchez, and this repository was created for my CSC256 class. This README will be used to document my progress throughout the course.
 
 As I complete each lesson, I will upload my code, and any important updates. This repository will serve as a record of what I have learned and the skills I develop during this class.
+
+07//09/2026
+I started by creating the basic structure of my HTML page and my CSS stylesheet. In the HTML file, I created the main layout of the page and added the headings, including an H1 for "Welcome to the Home Page" and an H2 for "Student Information."
+
+In my CSS file, I began styling the page by choosing a background color, changing the heading colors, adjusting the font sizes, and changing the font to Times New Roman. I also wanted to add an outline around my main heading. At first I had some trouble getting the outline to appear correctly, but after some experimenting I was able to get it working.
+
+I also created my JavaScript file and prepared the project structure so everything would be ready when I started writing the JavaScript code.
+
+07/10/2026
+Today I started working on the JavaScript portion of the assignment. I followed the same format that was demonstrated during the class recording by using document.getElementById() to display my student information. I created JavaScript for my name, major, UAT email address, and expected graduation date.
+
+I also decided to include the UAT logo on my webpage to make the page look less empty. After adding the image, I noticed that the layout was not displaying the way I wanted. To organize the page better, I added a <div> with the ID student-info to group all of the student information into one section. This made it easier to organize the information and prepare the layout for the logo and text.
+
+Overall, I think the project is coming along well. My plan for the next work session is to finish the remaining styling, make any final color adjustments, and complete the overall appearance of the webpage.
+
+07/12/2026 
+
+Today I spent some time playing around with the CSS file. I tested different fonts and colors and tried to find a good placement for the UAT image on the page. I made a few changes until I found a style and layout that I liked. Overall, I finished the assignment and made sure the HTML, CSS, and JavaScript were working properly. Hopefully, the final webpage is up to the assignment standards.
