@@ -32,7 +32,7 @@ function addMovie() {
 function displayMovies() {
     // Start with an empty string that will hold the movie list
     let output = "";
-
+  movies.sort(); // Sort the movies in alphabetical order
     // Start counting at 0 because arrays always begin at 0
     // Keep going until every movie in the array has been displayed
     // Put every movie on its own line
