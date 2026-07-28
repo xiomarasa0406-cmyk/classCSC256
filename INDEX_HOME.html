@@ -28,7 +28,24 @@
         <p id="major"></p>
         <p id="graduation"></p>
       </div>
-    
+      <!-- my hr line is something i like to use to separate sections and br is just to give it space -->
+      <hr>
+      <br>
+      <header>
+    <h2>Favorite Movies</h2>
+    <h3>Enter your favorite movies below:</h3>
+      </header>
+      <!-- this is the input section for adding movies this is also connected to the JavaScript file -->
+<input type="text" id="movieInput" placeholder="Enter a movie title">
+<!-- theses are the buttons for interacting with the movie list -->
+<button onclick="addMovie()">Add Movie</button>
+<button onclick="displayMovies()">Display List</button>
+<button onclick="resetMovies()">Reset</button>
+<!-- i made 3 buttons so i have add movie and then display lisr(when clicked it would show the list of name you have made)
+ then i have reset which will clear everything -->
+<div id="movieList"></div>
+
+
      
    </main>
 
