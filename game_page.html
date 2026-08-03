@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Page</title>
+    <link rel="stylesheet" href="game_edit_page.css">
+    <script src="game.js" defer></script>
+</head>
+<body>
+   <header> 
+<h1> Game page</h1>
+<h2> Please enter your game information:</h2>
+
+   </header> 
+   <main>
+<form onsubmit="displayInfo(event)">
+
+    <label for="txtName">User Name:</label>
+
+    <input type="text" id="txtName" name="txtName" placeholder="Enter Name" required>
+            <br><br>
+
+        <label for="txtWeapon">Weapons:</label>
+        <input type="text" id="txtWeapon" placeholder="Enter Weapon">
+
+        <br><br>
+
+        <label for="numHealth">Health/Damage:</label>
+        <input type="number" id="numHealth" placeholder="Health">
+
+        <br><br>
+
+        <label for="numPoints">Point Total:</label>
+        <input type="number" id="numPoints" placeholder="Points">
+
+        <br><br>
+
+    <textarea id="txtaOutput" rows="8" cols="40" readonly></textarea>
+    <br><br>
+    
+       <input type="submit" value="Submit">
+    </form>
+
+ 
+
+   </main>
+</body>
+</html>
