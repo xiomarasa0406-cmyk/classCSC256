@@ -1,7 +1,6 @@
-function displayInfo(event)
-{
+function displayInfo(event) {
+    // so there is where the form i made form html page is being called and the event is being passed to the function.
     event.preventDefault();
-
     // Get the values from the form
     let txtName = document.getElementById("txtName").value;
     let txtWeapon = document.getElementById("txtWeapon").value;

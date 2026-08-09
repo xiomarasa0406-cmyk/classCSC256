@@ -16,6 +16,7 @@ label {
     font-family: 'times roman', Times, serif;
     color: rgb(44, 237, 255);
 }
+/* so this is where i add size and color to the boxes where the user add their text */
 input[type="text"] {
     width: 300px;
     padding: 10px;
@@ -23,6 +24,7 @@ input[type="text"] {
     border: 5px solid rgb(4, 128, 42);
     border-radius: 5px;
 }
+/* this is for the submit button */
 input[type="submit"] {
     background-color: rgb(56, 135, 82);
     color: white;
@@ -31,6 +33,7 @@ input[type="submit"] {
     padding: 10px;
     margin: 10px;
 }
+/* this is for the boxes for number inputs */
 input[type="number"] {
     width: 300px;
     padding: 10px;
@@ -38,7 +41,7 @@ input[type="number"] {
     border: 5px solid rgb(2, 142, 48);
     border-radius: 5px;
 }
-
+/* this is the text area where will show all the information of all the other fields all together */
 textarea {
     width: 300px;
     height: 100px;
@@ -46,4 +49,49 @@ textarea {
     font-size: 16px;
     border: 6px solid rgb(2, 142, 48);
     border-radius: 5px;
+}
+
+
+#board {
+    width: 480px;
+    height: 480px;
+
+    margin: 30px auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(8, 60px);
+    grid-template-rows: repeat(8, 60px);
+
+    border: 4px solid rgb(0, 0, 0);
+}
+/* this is the style for squares on the board */
+.checkerSquare {
+    width: 60px;
+    height: 60px;
+}
+/* this is how the checker pieces will look in size and shape */
+.checkerpiece{
+    width:40px;
+    height:40px;
+    border-radius: 20px; 
+    box-shadow: 3px 3px 3px rgb(71, 0, 82);
+    margin: 10px
+  
+}
+/* here is the dark checker piece */
+.checkerpiece-dark {
+    background-color: rgb(82, 2, 61); 
+}
+/* here is the light checker piece */
+.checkerpiece-light {
+    background-color: rgb(159, 4, 194);
+}
+
+.checkerSquareBGalt {
+    background-color: rgb(3, 232, 122);
+}   
+
+#spnSecret {
+    display:none;
 }
