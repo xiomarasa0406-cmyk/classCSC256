@@ -8,39 +8,58 @@
     <script src="game.js" defer></script>
 </head>
 <body>
+    <!-- this is the header for the game page and this is where the form will be placed so youll add the information that well be needed -->
    <header> 
 <h1> Game page</h1>
 <h2> Please enter your game information:</h2>
 
    </header> 
+   <!-- i started with the main content that is the form where the user input their info  -->
+
    <main>
 <form onsubmit="displayInfo(event)">
-
+<!-- this label is where the user adds their name -->
     <label for="txtName">User Name:</label>
-
+<!-- this is where they will be able to type their own user and  this label must be filled in or there form with not be submitted -->
     <input type="text" id="txtName" name="txtName" placeholder="Enter Name" required>
             <br><br>
-
+<!-- the br is where i want to add a line break -->
+ <!-- this is the label for the weapon input -->
         <label for="txtWeapon">Weapons:</label>
         <input type="text" id="txtWeapon" placeholder="Enter Weapon">
 
         <br><br>
-
+<!-- this is the label for the health/damage input -->
         <label for="numHealth">Health/Damage:</label>
         <input type="number" id="numHealth" placeholder="Health">
 
         <br><br>
-
+<!-- this is the label for the point total input -->
         <label for="numPoints">Point Total:</label>
         <input type="number" id="numPoints" placeholder="Points">
 
         <br><br>
-
+<!-- this is the output area where the user information will be showed all together -->
     <textarea id="txtaOutput" rows="8" cols="40" readonly></textarea>
     <br><br>
-    
+
        <input type="submit" value="Submit">
-    </form>
+</form>
+
+<hr>
+<br> <br> 
+<!-- this is the header for the checkers game -->
+ <!-- the hr makes the line and the br for some space -->
+<header> 
+    <h1>Checkers Game</h1>
+
+    <p>Click a checker piece and then click a nearby square to move it.</p>
+</header>
+<!-- the board where the checkers game will be played -->
+    <div id="board"></div>
+    <span id="spnSecret"></span>
+<!-- this is the script for the js  -->
+    <script src="checkers.js"></script>
 
  
 
